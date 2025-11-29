@@ -1,0 +1,232 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9edf1;
+    color: #333;
+    line-height: 1.6;
+}
+
+.navbar {
+   background: linear-gradient(135deg, #1D3557 0%, #2a4a7a 100%);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.navbar-brand i {
+    margin-right: 10px;
+}
+
+/* Results Container */
+.results-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.search-info h1 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.search-query {
+    background-color: #e9f7fe;
+    border-left: 4px solid #3498db;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0 4px 4px 0;
+}
+
+.results-count {
+    background-color: #e8f5e9;
+    border-left: 4px solid #4caf50;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0 4px 4px 0;
+    font-size: 1.1rem;
+}
+
+/* Project Cards */
+.results-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.project-title {
+    color: #2c3e50;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.project-meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.project-meta i {
+    color: #3498db;
+}
+
+/* Requirements Sections */
+.requirements-section {
+    margin-bottom: 1.5rem;
+}
+
+.requirements-section h4 {
+    color: #2c3e50;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.requirements-section h4 i {
+    color: #3498db;
+}
+
+.requirements-list {
+    padding-left: 1.5rem;
+    margin-bottom: 0;
+}
+
+.requirements-list li {
+    margin-bottom: 0.5rem;
+    position: relative;
+}
+
+.requirements-list.functional li:before {
+    content: "✓";
+    color: #4caf50;
+    font-weight: bold;
+    position: absolute;
+    left: -1.5rem;
+}
+
+.requirements-list.nonfunctional li:before {
+    content: "★";
+    color: #ff9800;
+    font-weight: bold;
+    position: absolute;
+    left: -1.5rem;
+}
+
+/* No Abstract Message */
+.no-abstract {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #777;
+    font-style: italic;
+    padding: 0.75rem;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 80px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.no-results i {
+    font-size: 4rem;
+    color: #bdc3c7;
+    margin-bottom: 1.5rem;
+}
+
+.no-results h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.no-results p {
+    color: #7f8c8d;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.back-btn {
+    display: inline-block;
+    background-color: #244879;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background: linear-gradient(135deg, #14324e, #5171a8);
+    transition: background 0.3s ease;
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+    text-align:center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    background: linear-gradient(135deg, #1D3557 0%, #2a4a7a 100%);;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .project-meta {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .results-container {
+        padding: 0 1rem;
+    }
+    
+    .project-card {
+        padding: 1rem;
+    }
+}
